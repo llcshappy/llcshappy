@@ -75,23 +75,30 @@ Algorithm lead at **AlpsenTek**, working on event vision sensors (EVS) and hybri
 
 ### 📌 Featured Repositories
 
-<p>
-  <a href="https://github.com/llcshappy/Monocular-3D-Human-Pose">
-    <img height="112" alt="Monocular-3D-Human-Pose" src="https://github-readme-stats.vercel.app/api/pin/?username=llcshappy&repo=Monocular-3D-Human-Pose&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&cache_seconds=86400">
-  </a>
-  <a href="https://github.com/llcshappy/ClearView">
-    <img height="112" alt="ClearView" src="https://github-readme-stats.vercel.app/api/pin/?username=llcshappy&repo=ClearView&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&cache_seconds=86400">
-  </a>
-</p>
+| Project | Focus | Stars | Forks |
+| :--- | :--- | ---: | ---: |
+| **[Monocular-3D-Human-Pose](https://github.com/llcshappy/Monocular-3D-Human-Pose)** | Monocular 3D human pose estimation in the wild | 149 | 16 |
+| **[ClearView](https://github.com/llcshappy/ClearView)** | Utilities for Python development | 1 | 0 |
 
 ---
 
 ### 📊 GitHub Stats
 
-<p>
-  <img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=llcshappy&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&cache_seconds=86400">
-  <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=llcshappy&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&cache_seconds=86400">
-</p>
+| [Public repositories](https://github.com/llcshappy?tab=repositories&type=source) | Stars earned | Forks received | Merged PRs |
+| :---: | :---: | :---: | :---: |
+| **5** | **153** | **16** | [View live](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Allcshappy+is%3Amerged+is%3Apublic) |
+
+#### Top Languages
+
+| Language | Share of code |
+| :--- | ---: |
+| Python | 74.1% |
+| HTML | 10.2% |
+| CSS | 8.5% |
+| JavaScript | 7.3% |
+
+<sub>Snapshot · 2026-12-28 · Repository metrics exclude forks. Language shares are based on bytes of code.</sub>
+
 
 <!--
   Optional extras — uncomment if you want them back.
