@@ -14,7 +14,9 @@
   <a href="mailto:llcshappy@gmail.com">
     <img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white">
   </a>
-  <img alt="Followers" src="https://img.shields.io/github/followers/llcshappy?style=flat-square&logo=github&logoColor=white&label=Followers&color=181717">
+  <a href="https://github.com/llcshappy?tab=followers">
+    <img alt="Followers" src="https://img.shields.io/github/followers/llcshappy?style=flat-square&logo=github&logoColor=white&label=Followers&color=181717">
+  </a>
 </p>
 
 ---
